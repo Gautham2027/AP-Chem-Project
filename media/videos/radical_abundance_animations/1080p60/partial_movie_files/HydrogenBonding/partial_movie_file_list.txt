@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2257293077_1137158975_223132457.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_2707868958_621310459.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_3394500337_1038357003.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_1043304872_1365938973.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_4062829542_2271026331.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_1609504949_1929700422.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_2552855209_609274732.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_1766923125_2358810818.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/HydrogenBonding/2135761390_3394500337_631829896.mp4'

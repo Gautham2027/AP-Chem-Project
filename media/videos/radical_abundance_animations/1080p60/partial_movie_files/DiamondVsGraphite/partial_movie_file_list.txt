@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2257293077_3399099014_223132457.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_1311523483_1411021957.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_3438729760_1253662956.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_630696229_3523005429.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_3701083889_598373489.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_2133828690_923621532.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_2655527009_2463631407.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_2041676405_425558937.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_1008161769_2109229735.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_2552855209_2988252114.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_1021050720_2358810818.mp4'
+file 'file:/workspaces/AP-Chem-Project/media/videos/radical_abundance_animations/1080p60/partial_movie_files/DiamondVsGraphite/2135761390_3394500337_631829896.mp4'
