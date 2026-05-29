@@ -519,17 +519,17 @@ class ReactionCoordinate(Scene):
 
         self.play(Create(curve_points), run_time=2)
 
-        # Reactants label
-        react_dot = Dot(axes.c2p(1, 1.35), color=GREEN, radius=0.08)
-        react_label = Text("Reactants", font_size=20, color=GREEN).next_to(react_dot, LEFT+DOWN, buff=0.1)
+# Reactants label - Repositioned to sit cleanly above its starting curve point
+        react_dot = Dot(axes.c2p(1, 1.41), color=GREEN, radius=0.08)
+        react_label = Text("Reactants", font_size=20, color=GREEN).next_to(react_dot, UP, buff=0.2)
 
-        # Transition state label
-        ts_dot = Dot(axes.c2p(5, 8.0), color=RED, radius=0.1)
+        # Transition state label - Corrected from y=8.0 to y=7.4 to match the curve's true peak
+        ts_dot = Dot(axes.c2p(5, 7.4), color=RED, radius=0.1)
         ts_label = Text("Transition\nState ‡", font_size=20, color=RED).next_to(ts_dot, UP, buff=0.15)
 
-        # Products label
-        prod_dot = Dot(axes.c2p(9, 0.9), color=YELLOW, radius=0.08)
-        prod_label = Text("Products", font_size=20, color=YELLOW).next_to(prod_dot, RIGHT+DOWN, buff=0.1)
+        # Products label - Repositioned to sit cleanly above its ending curve point
+        prod_dot = Dot(axes.c2p(9, 0.42), color=YELLOW, radius=0.08)
+        prod_label = Text("Products", font_size=20, color=YELLOW).next_to(prod_dot, UP, buff=0.2)
 
         self.play(
             FadeIn(react_dot), FadeIn(react_label),
@@ -537,9 +537,9 @@ class ReactionCoordinate(Scene):
             FadeIn(prod_dot), FadeIn(prod_label)
         )
 
-        # Activation energy brace
-        ea_line = DashedLine(axes.c2p(1, 1.35), axes.c2p(1, 8.0), color=ORANGE, stroke_width=2)
-        ea_label = Text("Eₐ\n(Activation\nEnergy)", font_size=19, color=ORANGE).next_to(ea_line, LEFT, buff=0.1)
+        # Activation energy brace - Corrected endpoints and shifted text to the right side
+        ea_line = DashedLine(axes.c2p(1, 1.41), axes.c2p(1, 7.4), color=ORANGE, stroke_width=2)
+        ea_label = Text("Eₐ\n(Activation\nEnergy)", font_size=19, color=ORANGE).next_to(ea_line, RIGHT, buff=0.2)
 
         self.play(Create(ea_line), FadeIn(ea_label))
 
@@ -719,11 +719,11 @@ class CrystalLatticeAssembly(Scene):
         title = Text("Atomically Precise Structure", font_size=34, color=WHITE).to_edge(UP)
         self.play(FadeIn(title))
 
-        # Build a 5x4 grid lattice atom by atom
+# Build a 5x4 grid lattice atom by atom - shifted down slightly to prevent box collision
         rows, cols = 4, 5
         spacing = 1.1
         start_x = -(cols - 1) * spacing / 2
-        start_y = -(rows - 1) * spacing / 2 - 0.3
+        start_y = -(rows - 1) * spacing / 2 - 0.5
 
         atoms = VGroup()
         bonds_h = VGroup()
@@ -752,9 +752,9 @@ class CrystalLatticeAssembly(Scene):
 
         self.play(Create(bonds_h), Create(bonds_v), run_time=1.5)
 
-        # Highlight: no defects
+# Highlight: no defects - lowered slightly to clear the shifted grid box
         no_defect = Text("No grain boundaries. No defects. Every atom placed.",
-                        font_size=22, color=GREEN_B).shift(DOWN*2.5)
+                        font_size=22, color=GREEN_B).shift(DOWN*2.6)
         self.play(FadeIn(no_defect))
 
         # Contrast: highlight a "perfect" glow
